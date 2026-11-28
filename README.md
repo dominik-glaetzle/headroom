@@ -61,7 +61,7 @@ Headroom uses the same undocumented usage endpoints the official apps use. They 
 ## Build from source
 
 ```sh
-git clone <this repo>
+git clone https://github.com/dominik-glaetzle/headroom.git
 cd headroom
 open Headroom.xcodeproj   # then Product ▸ Run
 ```

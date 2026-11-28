@@ -190,7 +190,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.headroom.Headroom;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.dominik-glaetzle.Headroom";
 				PRODUCT_NAME = Headroom;
 				SDKROOT = macosx;
 			};
@@ -268,7 +268,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = io.github.headroom.Headroom;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.dominik-glaetzle.Headroom";
 				PRODUCT_NAME = Headroom;
 				SDKROOT = macosx;
 			};

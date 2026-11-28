@@ -1,6 +1,6 @@
 name: Headroom
 options:
-  bundleIdPrefix: io.github.headroom
+  bundleIdPrefix: io.github.dominik-glaetzle
   deploymentTarget:
     macOS: "14.0"
   createIntermediateGroups: true
@@ -29,7 +29,7 @@ targets:
         NSHumanReadableCopyright: "MIT License"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.headroom.Headroom
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.dominik-glaetzle.Headroom
         PRODUCT_NAME: Headroom
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CODE_SIGN_IDENTITY: "-"
