@@ -20,6 +20,8 @@ and a per-model breakdown.
 brew install --cask dominik-glaetzle/tap/headroom
 ```
 
+If Homebrew says the tap is untrusted, run `brew trust dominik-glaetzle/tap` and try again.
+
 ### Manual
 
 1. Download `Headroom.zip` from the [latest release](../../releases/latest) and unzip it.
