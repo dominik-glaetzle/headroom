@@ -89,7 +89,7 @@ struct ProviderSection: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 6) {
                 if let icon = StatusLabel.icon(provider) {
-                    Image(nsImage: icon).resizable().frame(width: 14, height: 14)
+                    Image(nsImage: icon).resizable().scaledToFit().frame(width: 14, height: 14)
                 }
                 Text(provider.name).font(.subheadline.weight(.semibold))
                 if let plan = model.snapshots[provider]?.plan {

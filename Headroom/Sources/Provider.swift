@@ -2,7 +2,7 @@ import Foundation
 
 /// A service whose usage limits Headroom can display.
 enum Provider: String, CaseIterable, Identifiable {
-    case claude, codex
+    case claude, codex, antigravity
 
     var id: String { rawValue }
 
@@ -10,17 +10,24 @@ enum Provider: String, CaseIterable, Identifiable {
         switch self {
         case .claude: "Claude"
         case .codex: "Codex"
+        case .antigravity: "Antigravity"
         }
     }
 
     /// Name of the bundled SVG in Resources/ProviderIcons.
-    var iconName: String { rawValue }
+    var iconName: String {
+        switch self {
+        case .antigravity: "agy"
+        default: rawValue
+        }
+    }
 
     /// CLI binary that owns the login Headroom reads.
     var cliName: String {
         switch self {
         case .claude: "claude"
         case .codex: "codex"
+        case .antigravity: "agy"
         }
     }
 
@@ -29,6 +36,15 @@ enum Provider: String, CaseIterable, Identifiable {
         switch self {
         case .claude: ["auth", "login"]
         case .codex: ["login"]
+        case .antigravity: []
+        }
+    }
+
+    /// Shown in Terminal above the login command.
+    var loginHint: String? {
+        switch self {
+        case .antigravity: "Sign in with Google when asked, then quit with Ctrl+C."
+        default: nil
         }
     }
 
@@ -36,6 +52,7 @@ enum Provider: String, CaseIterable, Identifiable {
         switch self {
         case .claude: URL(string: "https://docs.anthropic.com/en/docs/claude-code/setup")!
         case .codex: URL(string: "https://github.com/openai/codex#installation")!
+        case .antigravity: URL(string: "https://antigravity.google")!
         }
     }
 
@@ -43,6 +60,7 @@ enum Provider: String, CaseIterable, Identifiable {
         switch self {
         case .claude: try await ClaudeClient.fetch()
         case .codex: try await CodexClient.fetch()
+        case .antigravity: try await AntigravityClient.fetch()
         }
     }
 }

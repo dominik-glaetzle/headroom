@@ -54,7 +54,7 @@ enum ClaudeClient {
     /// True when a Claude Code login exists, without reading the secret.
     static var hasLogin: Bool {
         if FileManager.default.fileExists(atPath: credentialsFile.path) { return true }
-        return runSecurity(["find-generic-password", "-s", keychainService]) != nil
+        return Keychain.exists(service: keychainService)
     }
 
     static func fetch() async throws -> UsageSnapshot {
@@ -113,11 +113,9 @@ enum ClaudeClient {
     }
 
     /// Claude Code keeps its login in the login Keychain on macOS (and in
-    /// ~/.claude/.credentials.json on some setups). The Keychain item is read
-    /// through /usr/bin/security so the item's existing access list applies:
-    /// macOS asks once and "Always Allow" keeps it quiet afterwards.
+    /// ~/.claude/.credentials.json on some setups).
     private static func loadCredentials() -> Credentials? {
-        if let data = runSecurity(["find-generic-password", "-s", keychainService, "-w"]),
+        if let data = Keychain.read(service: keychainService),
            let credentials = try? JSONDecoder().decode(Credentials.self, from: data),
            credentials.claudeAiOauth != nil {
             return credentials
@@ -126,18 +124,5 @@ enum ClaudeClient {
             return try? JSONDecoder().decode(Credentials.self, from: data)
         }
         return nil
-    }
-
-    private static func runSecurity(_ arguments: [String]) -> Data? {
-        let process = Process()
-        process.executableURL = URL(fileURLWithPath: "/usr/bin/security")
-        process.arguments = arguments
-        let pipe = Pipe()
-        process.standardOutput = pipe
-        process.standardError = FileHandle.nullDevice
-        do { try process.run() } catch { return nil }
-        let data = pipe.fileHandleForReading.readDataToEndOfFile()
-        process.waitUntilExit()
-        return process.terminationStatus == 0 ? data : nil
     }
 }

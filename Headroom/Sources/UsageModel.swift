@@ -19,6 +19,7 @@ final class UsageModel: ObservableObject {
 
     @AppStorage("enabled.claude") var claudeEnabled = true { willSet { objectWillChange.send() } }
     @AppStorage("enabled.codex") var codexEnabled = true { willSet { objectWillChange.send() } }
+    @AppStorage("enabled.antigravity") var antigravityEnabled = true { willSet { objectWillChange.send() } }
     @AppStorage("menuBar.showWeekly") var showWeeklyInMenuBar = true { willSet { objectWillChange.send() } }
 
     private var timer: Timer?
@@ -39,6 +40,7 @@ final class UsageModel: ObservableObject {
         switch provider {
         case .claude: claudeEnabled
         case .codex: codexEnabled
+        case .antigravity: antigravityEnabled
         }
     }
 
@@ -46,6 +48,7 @@ final class UsageModel: ObservableObject {
         switch provider {
         case .claude: claudeEnabled = enabled
         case .codex: codexEnabled = enabled
+        case .antigravity: antigravityEnabled = enabled
         }
         if enabled { Task { await refresh(provider) } }
     }
@@ -89,7 +92,8 @@ final class UsageModel: ObservableObject {
                 NSWorkspace.shared.open(provider.installURL)
                 return
             }
-            CLI.openInTerminal(provider.cliName, provider.loginArguments, title: "Connect \(provider.name) to Headroom")
+            CLI.openInTerminal(provider.cliName, provider.loginArguments,
+                               title: "Connect \(provider.name) to Headroom", hint: provider.loginHint)
             connecting.insert(provider)
             defer { connecting.remove(provider) }
             for _ in 0..<60 {  // ~5 minutes
@@ -134,13 +138,14 @@ enum CLI {
 
     /// Writes a small .command file and opens it, which runs it in Terminal
     /// without needing Automation permissions.
-    static func openInTerminal(_ name: String, _ arguments: [String], title: String) {
+    static func openInTerminal(_ name: String, _ arguments: [String], title: String, hint: String? = nil) {
         let command = ([name] + arguments).joined(separator: " ")
         let script = """
         #!/bin/zsh -l
         clear
         echo "\(title)"
         echo "Running: \(command)"
+        \(hint.map { "echo \"\($0)\"" } ?? "")
         echo
         \(command)
         echo

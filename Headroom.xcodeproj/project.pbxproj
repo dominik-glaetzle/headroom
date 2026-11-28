@@ -9,9 +9,12 @@
 /* Begin PBXBuildFile section */
 		1067918D5916D5AAC96333E4 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = EE5025214F7499A08BEDC77C /* AppIcon.icon */; };
 		1AAC9F7F0D30B96B3EBC5618 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9BC24E16DE036576DFBB883 /* Provider.swift */; };
+		2944C1DBA1459184D2A54F30 /* agy.svg in Resources */ = {isa = PBXBuildFile; fileRef = 54C67C211FAA1471A6B0C15F /* agy.svg */; };
 		4B2A0A646B7E560B969A0CC9 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A56E930C2804667A14C0E0 /* MenuView.swift */; };
 		5B002540ED20F080545EF061 /* HeadroomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B872BB697F639504127133 /* HeadroomApp.swift */; };
+		66944E8BB60215EE43566534 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A4BA04F4A4EAF12BEEEEBE0 /* Keychain.swift */; };
 		991AB8EF0C43FF6A6D739897 /* UsageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11146BC961E540A6840D736 /* UsageModel.swift */; };
+		A12BDD84058F6AB19A27802F /* AntigravityClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D3DF65EE12BC8C491AED749 /* AntigravityClient.swift */; };
 		AC7932CBFAB76033B40E5926 /* StatusLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93189799AF3F0E0A30B9EBF /* StatusLabel.swift */; };
 		D296CD55AEF64A69DE6744D8 /* CodexClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F580ADEA437BC15595E253 /* CodexClient.swift */; };
 		EC883EC1D398B5450BEF4726 /* claude.svg in Resources */ = {isa = PBXBuildFile; fileRef = C46CBE81F2232DEF046BA862 /* claude.svg */; };
@@ -20,8 +23,11 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0A4BA04F4A4EAF12BEEEEBE0 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
 		172306CB9E6ECE90F1D69FAF /* codex.svg */ = {isa = PBXFileReference; path = codex.svg; sourceTree = "<group>"; };
 		1E80C3142251E59C561CCCBC /* Headroom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Headroom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		54C67C211FAA1471A6B0C15F /* agy.svg */ = {isa = PBXFileReference; path = agy.svg; sourceTree = "<group>"; };
+		7D3DF65EE12BC8C491AED749 /* AntigravityClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AntigravityClient.swift; sourceTree = "<group>"; };
 		7D45287FB1C92B2F57E72F0C /* ClaudeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeClient.swift; sourceTree = "<group>"; };
 		89B872BB697F639504127133 /* HeadroomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadroomApp.swift; sourceTree = "<group>"; };
 		B7A56E930C2804667A14C0E0 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
@@ -45,9 +51,11 @@
 		2607F6C195746F1A0A43D050 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
+				7D3DF65EE12BC8C491AED749 /* AntigravityClient.swift */,
 				7D45287FB1C92B2F57E72F0C /* ClaudeClient.swift */,
 				E0F580ADEA437BC15595E253 /* CodexClient.swift */,
 				89B872BB697F639504127133 /* HeadroomApp.swift */,
+				0A4BA04F4A4EAF12BEEEEBE0 /* Keychain.swift */,
 				B7A56E930C2804667A14C0E0 /* MenuView.swift */,
 				D9BC24E16DE036576DFBB883 /* Provider.swift */,
 				D93189799AF3F0E0A30B9EBF /* StatusLabel.swift */,
@@ -85,6 +93,7 @@
 		A9DB017825946889F049A47E /* ProviderIcons */ = {
 			isa = PBXGroup;
 			children = (
+				54C67C211FAA1471A6B0C15F /* agy.svg */,
 				C46CBE81F2232DEF046BA862 /* claude.svg */,
 				172306CB9E6ECE90F1D69FAF /* codex.svg */,
 			);
@@ -151,6 +160,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1067918D5916D5AAC96333E4 /* AppIcon.icon in Resources */,
+				2944C1DBA1459184D2A54F30 /* agy.svg in Resources */,
 				EC883EC1D398B5450BEF4726 /* claude.svg in Resources */,
 				FB78B5D2D8D4C14E4A82E1C8 /* codex.svg in Resources */,
 			);
@@ -163,9 +173,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A12BDD84058F6AB19A27802F /* AntigravityClient.swift in Sources */,
 				FC532D91D47CA04E19569B58 /* ClaudeClient.swift in Sources */,
 				D296CD55AEF64A69DE6744D8 /* CodexClient.swift in Sources */,
 				5B002540ED20F080545EF061 /* HeadroomApp.swift in Sources */,
+				66944E8BB60215EE43566534 /* Keychain.swift in Sources */,
 				4B2A0A646B7E560B969A0CC9 /* MenuView.swift in Sources */,
 				1AAC9F7F0D30B96B3EBC5618 /* Provider.swift in Sources */,
 				AC7932CBFAB76033B40E5926 /* StatusLabel.swift in Sources */,
@@ -230,7 +242,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -243,7 +255,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -308,7 +320,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -327,7 +339,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
