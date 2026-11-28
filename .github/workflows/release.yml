@@ -10,14 +10,42 @@ permissions:
 jobs:
   build:
     runs-on: macos-26
+    env:
+      # Fine-grained token with "Contents: read and write" on the homebrew-tap repo.
+      # Without it, the release is still published and the cask update is skipped.
+      TAP_TOKEN: ${{ secrets.TAP_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+
       - name: Build
         run: |
           xcodebuild -project Headroom.xcodeproj -scheme Headroom -configuration Release \
             -derivedDataPath build MARKETING_VERSION="${GITHUB_REF_NAME#v}" build
           ditto -c -k --keepParent build/Build/Products/Release/Headroom.app Headroom.zip
+
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" Headroom.zip --generate-notes
+
+      - name: Update Homebrew cask
+        if: env.TAP_TOKEN != ''
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          SHA256=$(shasum -a 256 Headroom.zip | awk '{print $1}')
+
+          git clone "https://x-access-token:${TAP_TOKEN}@github.com/${GITHUB_REPOSITORY_OWNER}/homebrew-tap.git" tap
+          cd tap
+          sed -i '' -E \
+            -e "s/^  version \".*\"/  version \"${VERSION}\"/" \
+            -e "s/^  sha256 \".*\"/  sha256 \"${SHA256}\"/" \
+            Casks/headroom.rb
+
+          if git diff --quiet; then
+            echo "Cask already at ${VERSION}"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "headroom ${VERSION}"
+          git push
