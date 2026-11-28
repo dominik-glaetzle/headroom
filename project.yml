@@ -24,6 +24,8 @@ targets:
       path: Headroom/Info.plist
       properties:
         CFBundleDisplayName: Headroom
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         LSUIElement: true
         LSApplicationCategoryType: public.app-category.developer-tools
         NSHumanReadableCopyright: "MIT License"
