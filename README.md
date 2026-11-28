@@ -14,6 +14,14 @@ and a per-model breakdown.
 
 ## Install
 
+### Homebrew
+
+```sh
+brew install --cask dominik-glaetzle/tap/headroom
+```
+
+### Manual
+
 1. Download `Headroom.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Move `Headroom.app` to `/Applications`.
 3. The app is not notarized, so the first time you open it, right-click it and choose **Open**
