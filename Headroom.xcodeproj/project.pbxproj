@@ -1,0 +1,366 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1067918D5916D5AAC96333E4 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = EE5025214F7499A08BEDC77C /* AppIcon.icon */; };
+		1AAC9F7F0D30B96B3EBC5618 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9BC24E16DE036576DFBB883 /* Provider.swift */; };
+		4B2A0A646B7E560B969A0CC9 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A56E930C2804667A14C0E0 /* MenuView.swift */; };
+		5B002540ED20F080545EF061 /* HeadroomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B872BB697F639504127133 /* HeadroomApp.swift */; };
+		991AB8EF0C43FF6A6D739897 /* UsageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11146BC961E540A6840D736 /* UsageModel.swift */; };
+		AC7932CBFAB76033B40E5926 /* StatusLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93189799AF3F0E0A30B9EBF /* StatusLabel.swift */; };
+		D296CD55AEF64A69DE6744D8 /* CodexClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F580ADEA437BC15595E253 /* CodexClient.swift */; };
+		EC883EC1D398B5450BEF4726 /* claude.svg in Resources */ = {isa = PBXBuildFile; fileRef = C46CBE81F2232DEF046BA862 /* claude.svg */; };
+		FB78B5D2D8D4C14E4A82E1C8 /* codex.svg in Resources */ = {isa = PBXBuildFile; fileRef = 172306CB9E6ECE90F1D69FAF /* codex.svg */; };
+		FC532D91D47CA04E19569B58 /* ClaudeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D45287FB1C92B2F57E72F0C /* ClaudeClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		172306CB9E6ECE90F1D69FAF /* codex.svg */ = {isa = PBXFileReference; path = codex.svg; sourceTree = "<group>"; };
+		1E80C3142251E59C561CCCBC /* Headroom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Headroom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D45287FB1C92B2F57E72F0C /* ClaudeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeClient.swift; sourceTree = "<group>"; };
+		89B872BB697F639504127133 /* HeadroomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadroomApp.swift; sourceTree = "<group>"; };
+		B7A56E930C2804667A14C0E0 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		C46CBE81F2232DEF046BA862 /* claude.svg */ = {isa = PBXFileReference; path = claude.svg; sourceTree = "<group>"; };
+		D11146BC961E540A6840D736 /* UsageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageModel.swift; sourceTree = "<group>"; };
+		D93189799AF3F0E0A30B9EBF /* StatusLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusLabel.swift; sourceTree = "<group>"; };
+		D9BC24E16DE036576DFBB883 /* Provider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provider.swift; sourceTree = "<group>"; };
+		E0F580ADEA437BC15595E253 /* CodexClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexClient.swift; sourceTree = "<group>"; };
+		EE5025214F7499A08BEDC77C /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		13629C64DC71E34FB562AF3F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1E80C3142251E59C561CCCBC /* Headroom.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2607F6C195746F1A0A43D050 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7D45287FB1C92B2F57E72F0C /* ClaudeClient.swift */,
+				E0F580ADEA437BC15595E253 /* CodexClient.swift */,
+				89B872BB697F639504127133 /* HeadroomApp.swift */,
+				B7A56E930C2804667A14C0E0 /* MenuView.swift */,
+				D9BC24E16DE036576DFBB883 /* Provider.swift */,
+				D93189799AF3F0E0A30B9EBF /* StatusLabel.swift */,
+				D11146BC961E540A6840D736 /* UsageModel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		2B4E4DF26F79DCBB8F824DCC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A9DB017825946889F049A47E /* ProviderIcons */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		54898B0102B689781484A986 /* Headroom */ = {
+			isa = PBXGroup;
+			children = (
+				EE5025214F7499A08BEDC77C /* AppIcon.icon */,
+				2B4E4DF26F79DCBB8F824DCC /* Resources */,
+				2607F6C195746F1A0A43D050 /* Sources */,
+			);
+			path = Headroom;
+			sourceTree = "<group>";
+		};
+		62D65A057EA50D3E86A7F9F4 = {
+			isa = PBXGroup;
+			children = (
+				54898B0102B689781484A986 /* Headroom */,
+				13629C64DC71E34FB562AF3F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A9DB017825946889F049A47E /* ProviderIcons */ = {
+			isa = PBXGroup;
+			children = (
+				C46CBE81F2232DEF046BA862 /* claude.svg */,
+				172306CB9E6ECE90F1D69FAF /* codex.svg */,
+			);
+			path = ProviderIcons;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4686BFD5F1855F6871F8CA0A /* Headroom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E29D1F7476724620C0F38FD /* Build configuration list for PBXNativeTarget "Headroom" */;
+			buildPhases = (
+				E34AB7BC39BA4447F5B8BCDF /* Sources */,
+				F5B60506CE511B37E1A6269B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Headroom;
+			packageProductDependencies = (
+			);
+			productName = Headroom;
+			productReference = 1E80C3142251E59C561CCCBC /* Headroom.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5F2DC8D92D80C6725E159CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4686BFD5F1855F6871F8CA0A = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 8911E810F17D902BDE660A7F /* Build configuration list for PBXProject "Headroom" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 62D65A057EA50D3E86A7F9F4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 13629C64DC71E34FB562AF3F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4686BFD5F1855F6871F8CA0A /* Headroom */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5B60506CE511B37E1A6269B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1067918D5916D5AAC96333E4 /* AppIcon.icon in Resources */,
+				EC883EC1D398B5450BEF4726 /* claude.svg in Resources */,
+				FB78B5D2D8D4C14E4A82E1C8 /* codex.svg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E34AB7BC39BA4447F5B8BCDF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC532D91D47CA04E19569B58 /* ClaudeClient.swift in Sources */,
+				D296CD55AEF64A69DE6744D8 /* CodexClient.swift in Sources */,
+				5B002540ED20F080545EF061 /* HeadroomApp.swift in Sources */,
+				4B2A0A646B7E560B969A0CC9 /* MenuView.swift in Sources */,
+				1AAC9F7F0D30B96B3EBC5618 /* Provider.swift in Sources */,
+				AC7932CBFAB76033B40E5926 /* StatusLabel.swift in Sources */,
+				991AB8EF0C43FF6A6D739897 /* UsageModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		574DEEAA03EDB3B78AFC97D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Headroom/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.headroom.Headroom;
+				PRODUCT_NAME = Headroom;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6F8182B0FA7E1163F14CC5E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		701DB6FC9B95C9FCADE9A78C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Headroom/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.headroom.Headroom;
+				PRODUCT_NAME = Headroom;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		C67A61C4264023A03B96474D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E29D1F7476724620C0F38FD /* Build configuration list for PBXNativeTarget "Headroom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				574DEEAA03EDB3B78AFC97D7 /* Debug */,
+				701DB6FC9B95C9FCADE9A78C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8911E810F17D902BDE660A7F /* Build configuration list for PBXProject "Headroom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C67A61C4264023A03B96474D /* Debug */,
+				6F8182B0FA7E1163F14CC5E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F5F2DC8D92D80C6725E159CD /* Project object */;
+}
